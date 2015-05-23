@@ -1,6 +1,7 @@
 ### Mac の場合
 
 * python 使うのは初めてというかた
+
 http://continuum.io/downloads から anaconda を install してください
 
 * pyenv を用いる場合
