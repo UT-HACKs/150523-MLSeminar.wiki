@@ -18,6 +18,10 @@ pip install numpy matplotlib scikit-learn pandas ipython[all]
 vagrant up # VM 上に anaconda が自動で install されます
 vagrant ssh
 ```
+ipython notebook を用いるときは以下のようにしてください
+```
+ipython notebook --ip=0.0.0.0 # 127.0.0.1:8888 で開きます
+```
 
 ### Windows の場合
 
