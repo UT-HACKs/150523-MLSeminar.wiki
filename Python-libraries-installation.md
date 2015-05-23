@@ -15,6 +15,7 @@ pip install numpy matplotlib scikit-learn pandas ipython[all]
 * Vagrant / Virtual box を用いる場合
 
 ```
+git clone https://github.com/UT-HACKs/150523-MLSeminar.git
 vagrant up # VM 上に anaconda が自動で install されます
 vagrant ssh
 ```
